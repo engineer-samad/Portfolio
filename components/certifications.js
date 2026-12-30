@@ -8,20 +8,20 @@ class PortfolioCertifications extends HTMLElement {
         <div class="certs">
 
           <div class="cert">
-            <div class="cert-img"><img src="public/cert1.jpg" alt="Python for Everybody certificate"></div>
+            <div class="cert-img"><img src="/cert1.jpg" alt="Python for Everybody certificate"></div>
             <div class="cert-info">
               <h3>Python for Everybody</h3>
               <p>Coursera &middot; 2026</p>
-              <a href="public/cert1.jpg">View Certificate</a>
+              <a href="/cert1.jpg">View Certificate</a>
             </div>
           </div>
 
           <div class="cert">
-            <div class="cert-img"><img src="public/cert2.jpg" alt="Hackathon Participation certificate"></div>
+            <div class="cert-img"><img src="/cert2.jpg" alt="Hackathon Participation certificate"></div>
             <div class="cert-info">
               <h3>Hackathon Participation</h3>
               <p>NED University &middot; 2026</p>
-              <a href="public/cert2.jpg">View Certificate</a>
+              <a href="/cert2.jpg">View Certificate</a>
             </div>
           </div>
 
