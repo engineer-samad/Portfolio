@@ -5,7 +5,7 @@ class PortfolioNav extends HTMLElement {
       <nav>
         <div class="container">
           <a href="#home" class="logo">
-            <img src="/logo.png" alt="Abdul Samad Logo">
+            <img src="./public/logo.png" alt="Abdul Samad Logo">
           </a>
 
           <button class="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false">

@@ -7,8 +7,8 @@ class PortfolioProjects extends HTMLElement {
         <h2>Projects I've <span class="red">Built</span></h2>
         <div class="grid-2">
           <article class="card project">
-            <!-- Replace the words with an img element pointing to /sonicguard.png. -->
-            <div class="shot"><img src="/Sonicguard.jpg" alt="SonicGuard AI"></div>
+            <!-- Replace the words with an img element pointing to ./public/sonicguard.png. -->
+            <div class="shot"><img src="./public/Sonicguard.jpg" alt="SonicGuard AI"></div>
             <div class="info">
               <h3>SonicGuard AI</h3>
               <p class="grey">A Python-based machine sound anomaly detection application using Digital Signal Processing and Isolation Forest to identify unusual machine sounds.</p>
@@ -16,7 +16,7 @@ class PortfolioProjects extends HTMLElement {
             </div>
           </article>
           <article class="card project">
-            <div class="shot"><img src="/Studentmanagementsystem.jpeg" alt="Student Record Management System"></div>
+            <div class="shot"><img src="./public/Studentmanagementsystem.jpeg" alt="Student Record Management System"></div>
             <div class="info">
               <h3>Student Record Management System</h3>
               <p class="grey">A group C programming project for managing student records through a menu-driven application.</p>
@@ -25,7 +25,7 @@ class PortfolioProjects extends HTMLElement {
             </div>
           </article>
           <article class="card project">
-            <div class="shot"><img src="/CNC Part analyser.jpg" alt="CNC Part Analyser"></div>
+            <div class="shot"><img src="./public/CNC Part analyser.jpg" alt="CNC Part Analyser"></div>
             <div class="info">
               <h3>CNC Part Analyser</h3>
               <p class="grey">A Python-based application for analyzing CNC parts using image processing and machine learning techniques.</p>

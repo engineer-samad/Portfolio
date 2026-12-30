@@ -6,7 +6,7 @@ class PortfolioFooter extends HTMLElement {
           <div class="footer-top">
             <div class="footer-brand">
               <a href="#home">
-                <img src="/logo.png" alt="AS Logo" class="footer-logo">
+                <img src="./public/logo.png" alt="AS Logo" class="footer-logo">
               </a>
               <span class="footer-year">2026</span>
             </div>
