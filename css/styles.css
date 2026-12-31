@@ -551,3 +551,11 @@ html, body {
     border-bottom: none;
   }
 }
+
+/* Hidden until it scrolls into view */
+.reveal { opacity: 0; }
+
+/* Pop-up notification */
+.toast { position: fixed; left: 50%; top: 90px; transform: translateX(-50%); z-index: 60; width: max-content; max-width: 90vw; background: var(--card); color: white; border: 2px solid var(--button); border-radius: 12px; padding: 14px 24px; box-shadow: 0 8px 30px rgba(255, 59, 63, 0.35); animation: toast-in 0.4s ease-out; }
+.toast.error { border-style: dashed; }
+@keyframes toast-in { from { opacity: 0; transform: translate(-50%, -20px) scale(0.9); } }

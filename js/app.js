@@ -109,3 +109,69 @@ if (window.matchMedia("(pointer: fine)").matches) {
   }
   draw();
 }
+
+// Blur to Clear: items sharpen as you scroll to them
+if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  const items = document.querySelectorAll(
+    ".hero-text, .photo, main .label, main h2, #about .grey, main .card, main .cert, main .pill, .contact-copy .button"
+  );
+
+  const observer = new IntersectionObserver((entries) => {
+    entries
+      .filter((entry) => entry.isIntersecting)
+      .forEach((entry, index) => {
+        const item = entry.target;
+        observer.unobserve(item);          // animate only once
+        item.classList.remove("reveal");
+        item.animate(
+          [
+            { opacity: 0, filter: "blur(14px)", transform: "translateY(20px)" },
+            { opacity: 1, filter: "blur(0)", transform: "none" }
+          ],
+          { duration: 500, delay: index * 60, easing: "ease-out", fill: "backwards" }
+        );
+      });
+  }, { threshold: 0.15 });
+
+  items.forEach((item) => {
+    item.classList.add("reveal");
+    observer.observe(item);
+  });
+}
+
+
+// Send the contact form without leaving the page, then show a pop-up
+document.addEventListener("submit", async (event) => {
+  const form = event.target.closest(".contact-form");
+  if (!form) return;
+  event.preventDefault();               // don't open the Formspree page
+
+  const button = form.querySelector("button");
+  button.disabled = true;
+  button.textContent = "Sending...";
+
+  let message = "Message sent successfully!";
+  let failed = false;
+  try {
+    const response = await fetch(form.action, {
+      method: "POST",
+      body: new FormData(form),
+      headers: { Accept: "application/json" }
+    });
+    if (!response.ok) throw new Error();
+    form.reset();                       // empty the boxes
+  } catch {
+    failed = true;
+    message = "Message not sent. Please try again.";
+  }
+
+  button.disabled = false;
+  button.textContent = "Send Message";
+
+  const toast = document.createElement("div");
+  toast.className = failed ? "toast error" : "toast";
+  toast.setAttribute("role", "status");
+  toast.textContent = (failed ? "✖ " : "✔ ") + message;
+  document.body.appendChild(toast);
+  setTimeout(() => toast.remove(), 3500);
+});

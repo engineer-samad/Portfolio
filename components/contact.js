@@ -10,7 +10,7 @@ class PortfolioContact extends HTMLElement {
             <span aria-hidden="true">&#9993;</span> Contact me on Gmail
           </a>
         </div>
-        <form class="card contact-form" action="https://forms.gle/cLR4fjgdvKtZHpbs8" method="POST">
+        <form class="card contact-form" action="https://formspree.io/f/mqpbjldw" method="POST">
           <input name="name" placeholder="Your name" aria-label="Your name" required>
           <input name="email" type="email" placeholder="Your email" aria-label="Your email" required>
           <input name="subject" placeholder="Subject" aria-label="Subject" required>
